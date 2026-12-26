@@ -1,0 +1,70 @@
+{
+  "files": {
+    "19m_transformer-predictions.json": {
+      "bytes": 444271,
+      "sha256": "7ffbfbf724d0447f724e553ad4a1b5f6e2dacc8f62bc9e4118b2799fb9fc41d8"
+    },
+    "300k_cogcore-predictions.json": {
+      "bytes": 441641,
+      "sha256": "0d815468a4533ee769419fb85ac0f25f8f511144a779be428e8b71d8951cd9df"
+    },
+    "PROTOCOL.md": {
+      "bytes": 1952,
+      "sha256": "51354f647bf0dcd501193e1ecaf4308200ceddcc3575183c541354b2ab6ce986"
+    },
+    "RESULTS.md": {
+      "bytes": 2191,
+      "sha256": "7c1c658d70b124a5886404b9ca5a1254a68a1563cf415611faca1cf72ae2043c"
+    },
+    "SHA256SUMS": {
+      "bytes": 580,
+      "sha256": "a93f233095c9a3bb1dc48fbddf49c3a97bf58d8f83cbfb9a1ac042802c767de4"
+    },
+    "independent-verification.json": {
+      "bytes": 793,
+      "sha256": "13d504b1c4cabcc887edd8ff5f26ef50f77aee2f7ca4056d263e0b871f9ac0ed"
+    },
+    "predict.py": {
+      "bytes": 2764,
+      "sha256": "380c872375cc0c96035a9c88127aa2cf75109fd5399da29086153783ff049e80"
+    },
+    "router-predictions.json": {
+      "bytes": 34735,
+      "sha256": "ca0a59b58a99a607582ead56b0c8c7224b28968eb54e3c94696f280f41f7c0a2"
+    },
+    "router.py": {
+      "bytes": 1106,
+      "sha256": "3646e37e01fbf15d8e940b0a2edf2f026d66b6c31e8161c7142b13450f735174"
+    },
+    "run-all.sh": {
+      "bytes": 454,
+      "sha256": "15a6773b9d755276e52e707d1ddc0545ba38f7fecf4fa3c74df60ea60124a413"
+    },
+    "score.py": {
+      "bytes": 2325,
+      "sha256": "e03e740685d53d895b9b5605de23b5aecd8916a0c2a044047fbbd0cb16dfeea9"
+    },
+    "scores.json": {
+      "bytes": 983,
+      "sha256": "7cf2e9a67e6084f24b3ddff528c905081f46583dd555cc8fa976ba75f0eb1231"
+    },
+    "verify_results.py": {
+      "bytes": 2964,
+      "sha256": "e27be3212fa1d71bbccbc23f1fd1f6e41302bce1e64d7b162a1b330110d01540"
+    }
+  },
+  "predictions": {
+    "19m_transformer-predictions.json": {
+      "queries": 419,
+      "tasks": 400
+    },
+    "300k_cogcore-predictions.json": {
+      "queries": 419,
+      "tasks": 400
+    },
+    "router-predictions.json": {
+      "queries": 419,
+      "tasks": 400
+    }
+  }
+}

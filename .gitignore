@@ -1,0 +1,9 @@
+/ARC-AGI/
+/upstream/
+/official-harness/
+/.venv/
+/.score-venv/
+__pycache__/
+*.pyc
+*.tmp
+smoke-*-predictions.json

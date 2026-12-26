@@ -1,0 +1,40 @@
+{
+  "run": "reconstructed-v2",
+  "tasks": 400,
+  "queries": 419,
+  "19m": {
+    "task_averaged_pass1": 0.745,
+    "task_averaged_pass2": 0.79625,
+    "strict_task_pass1": 0.7425,
+    "strict_task_pass2": 0.795,
+    "query_pass1": 312,
+    "query_pass2": 334
+  },
+  "305k": {
+    "task_averaged_pass1": 0.61125,
+    "task_averaged_pass2": 0.65875,
+    "strict_task_pass1": 0.605,
+    "strict_task_pass2": 0.6525,
+    "query_pass1": 256,
+    "query_pass2": 277
+  },
+  "hybrid": {
+    "task_averaged_pass1": 0.745,
+    "task_averaged_pass2": 0.79625,
+    "strict_task_pass1": 0.7425,
+    "strict_task_pass2": 0.795,
+    "query_pass1": 312,
+    "query_pass2": 334
+  },
+  "routed_tasks": 0,
+  "routed_queries": 0,
+  "routed_rule_correct_queries": 0,
+  "routing_gains_queries": 0,
+  "routing_losses_queries": 0,
+  "routing_tied_queries": 0,
+  "measured_model_seconds": {
+    "19m": 14426.36695984385,
+    "305k": 31481.257042135796
+  },
+  "factorized_hybrid_seconds": 14426.810671165891
+}

@@ -1,0 +1,23 @@
+{
+  "harness_revision": "82d20e6859f5e1bf7ebca20870d74d6929d9714f",
+  "dataset_revision": "399030444e0ab0cc8b4e199870fb20b863846f34",
+  "tasks": 400,
+  "queries": 419,
+  "score_matches": true,
+  "scores": {
+    "19m": {
+      "task_averaged_pass1": 0.745,
+      "task_averaged_pass2": 0.79625
+    },
+    "305k": {
+      "task_averaged_pass1": 0.61125,
+      "task_averaged_pass2": 0.65875
+    },
+    "hybrid": {
+      "task_averaged_pass1": 0.745,
+      "task_averaged_pass2": 0.79625
+    }
+  },
+  "pydantic_version": "2.13.4",
+  "metadata_note": "Placeholder cost/token/time fields for schema only; not measured."
+}
