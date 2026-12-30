@@ -1,6 +1,6 @@
 # ARC-AGI-1: four-view cognitive-core evaluation
 
-**Private review draft — not a leaderboard submission or a new trained model.**
+**Public reproducibility record — evaluation on public ARC-AGI-1 tasks, not a leaderboard submission or a new trained model.**
 
 This is a reproducible local comparison of two frozen models released by doubleAI, plus a deliberately conservative symbolic router. We reduce the upstream inference budget from 80 augmented views to four and evaluate all 400 public ARC-AGI-1 evaluation tasks (419 test grids). Neither model was trained, fine-tuned, or altered locally. The compression and pretrained weights are doubleAI's work; this repository contributes the lower-view evaluation, reconstructed routing experiment, frozen predictions, and verification.
 
@@ -67,6 +67,10 @@ The originals reside in Git; the runner resumes partial manifests atomically. Ex
 - `official_rescore.py`, `official-rescore.json`: independent official-harness schema conversion and recorded scores.
 - `restore-dependencies.sh`, `verify_artifacts.py`: review helpers.
 
-Third-party repositories and weights are fetched in place at pinned revisions, not redistributed here. doubleAI's project is MIT-licensed, fchollet/ARC-AGI's dataset is Apache-2.0, ARC Prize's scoring repository is MIT-licensed. See each upstream project for its notices. Local code license and public release remain subject to the owner's review. All predictions correspond to the public evaluation set, not private benchmark data. See [ARC Prize guide](https://arcprize.org/guide/1) for evaluation guidelines.
+Third-party repositories and weights are fetched in place at pinned revisions, not redistributed here. doubleAI's project is MIT-licensed, fchollet/ARC-AGI's dataset is Apache-2.0, ARC Prize's scoring repository is MIT-licensed. See each upstream project for its notices. The local evaluation code and frozen predictions are published for inspection; no separate local-code license has been selected. All predictions correspond to the public evaluation set, not private benchmark data. See [ARC Prize guide](https://arcprize.org/guide/1) for evaluation guidelines.
 
-**Before public release:** review the scope, attribution, transductive disclosure, original versus reconstructed experiment, public-set status, licensing, and whether a fresh held-out evaluation and controlled timing study should be included. No public posting or leaderboard submission is authorized by this draft.
+## Next steps
+
+A genuinely held-out evaluation and a controlled, matched-load timing study remain separate future work. This repository does not report either result.
+
+Evaluation and reproducibility package: gqgs, with assistance from Horizon (OpenAI). The pretrained models, upstream training and compression method are doubleAI’s work.
